@@ -1,0 +1,6 @@
+crewai
+groq
+streamlit
+PyPDF2
+python-dotenv
+langchain-groq

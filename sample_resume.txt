@@ -1,0 +1,29 @@
+Jason Orie
+Software Developer | Lagos, Nigeria
+jasonorie@email.com | linkedin.com/in/johndoe | github.com/johndoe
+
+SKILLS
+Languages: Python, JavaScript, TypeScript
+Frameworks: React, Node.js, FastAPI
+Databases: PostgreSQL, MongoDB
+Tools: Git, Docker, VS Code
+Other: REST APIs, CI/CD, AWS
+
+WORK EXPERIENCE
+Backend Developer — TechCorp Lagos (Jan 2023 – Present)
+- Built and maintained REST APIs using Python and FastAPI
+- Deployed applications on AWS using EC2 and S3
+- Wrote unit tests that improved code coverage from 40% to 75%
+- Collaborated with a team of 5 in an Agile environment
+
+Freelance Web Developer (Jun 2021 – Dec 2022)
+- Developed 8 client websites using React and JavaScript
+- Integrated third-party APIs including payment gateways
+- Communicated directly with clients to gather requirements
+
+EDUCATION
+B.Sc. Computer Science — University of Lagos (2021)
+
+PROJECTS
+Task Manager API — REST API built with FastAPI and PostgreSQL
+Weather Dashboard — Fetches live weather data using OpenWeatherMap API
